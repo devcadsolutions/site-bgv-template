@@ -4,7 +4,7 @@ One-page website for Redgem Star Garden, a premium bougainvillea, bonsai and roo
 
 This repo is kept as a **reference and starting point** for other client websites. The page is plain HTML, CSS and JavaScript in a single `index.html`, with no build step and no framework.
 
-> This repo holds client details (name, logo, photos, phone number, location). Keep it private.
+> This repo is public and holds a real client's details (name, logo, photos, phone number, location). When you start a new site from it, replace all of them.
 
 ## What's in the repo
 
